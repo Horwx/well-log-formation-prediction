@@ -77,3 +77,15 @@ well-log-formation-prediction/
 ├── requirements.txt
 ├── README.md
 └── sample_well_logs.csv
+
+Try WellLog AI here:
+
+"Launch WellLog AI" (https://welllog-ai.streamlit.app/)
+
+Upload your well-log CSV data and predict geological formations using our trained Random Forest machine-learning model.
+
+Project Repository
+
+Explore the source code, trained model, documentation, and implementation:
+
+"View WellLog AI on GitHub" (https://github.com/Horwx/well-log-formation-prediction)
